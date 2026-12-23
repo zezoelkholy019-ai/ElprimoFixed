@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>البريمو | EL PRIMO - الطباخ إيجيبت</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-custom-search="true">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-content">
+            <div>
+                <span><i class="fa-solid fa-phone"></i> 01110600769</span>
+                <span><i class="fa-solid fa-location-dot"></i> البحيرة - دمنهور</span>
+            </div>
+
+            <div id="topAuthArea">
+                <a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> تسجيل الدخول</a>
+                <a href="register.html"><i class="fa-solid fa-user-plus"></i> إنشاء حساب</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <span class="logo-ar">البريمو</span>
+                <span class="logo-en">EL PRIMO</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن منتج أو قسم (مثل: الفول البلدي، العدس...)">
+                <button id="searchBtn" type="button" aria-label="بحث">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">
+                    <i class="fa-solid fa-cart-shopping"></i> سلة المشتريات
+                    <span id="cartCount" class="cart-badge">0</span>
+                </a>
+
+                <a href="login.html" class="account-link" id="headerAccountLink">
+                    <i class="fa-solid fa-user"></i> حسابي
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="active"><i class="fa-solid fa-house"></i> الرئيسية</a>
+            <a href="categories.html"><i class="fa-solid fa-border-all"></i> الأقسام</a>
+            <a href="products.html"><i class="fa-solid fa-layer-group"></i> المنتجات</a>
+            <a href="offers.html"><i class="fa-solid fa-tags"></i> العروض</a>
+            <a href="about.html"><i class="fa-solid fa-circle-info"></i> من نحن</a>
+            <a href="contact.html"><i class="fa-solid fa-headset"></i> تواصل معنا</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Slider -->
+        <section class="hero container">
+            <div class="hero-slides" id="heroSlides">
+                <div class="hero-content">
+                    <span class="hero-small" id="heroBadge">الطباخ إيجيبت تقدم لكم</span>
+                    <h1 id="heroTitle">البريمو</h1>
+                    <h2 id="heroSubtitle">عنوان الجودة والثقة في الأرز والبقوليات</h2>
+                    <p id="heroDescription">جودة تُرى ... وثقة تدوم</p>
+                    <div class="hero-actions">
+                        <a href="categories.html" class="main-btn" id="heroCta">
+                            اكتشف منتجاتنا <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+                        <a href="offers.html" class="secondary-btn">
+                            <i class="fa-solid fa-tags"></i> عروض اليوم
+                        </a>
+                    </div>
+                </div>
+
+                <button type="button" class="slider-arrow prev" id="prevSlide" aria-label="الشريحة السابقة">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <button type="button" class="slider-arrow next" id="nextSlide" aria-label="الشريحة التالية">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features container">
+            <div class="feature">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                    <h3>جودة مضمونة</h3>
+                    <p>فرز وتعبئة بمعايير عالية</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-handshake"></i>
+                <div>
+                    <h3>ثقة عملائنا</h3>
+                    <p>هي سر نجاحنا</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <h3>توصيل سريع</h3>
+                    <p>لجميع المناطق داخل مصر</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <i class="fa-solid fa-seedling"></i>
+                <div>
+                    <h3>بقوليات مختارة</h3>
+                    <p>أرز وبقوليات بعناية فائقة</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories (11 Approved Categories) -->
+        <section class="categories-section container">
+            <div class="section-title">
+                <span></span>
+                <h2>أقسام منتجاتنا</h2>
+                <span></span>
+            </div>
+
+            <p class="section-description">
+                اكتشف جميع أقسام البقوليات المعتمدة لدى البريمو — جودة نقية من الطباخ إيجيبت
+            </p>
+
+            <div class="categories-grid" id="categoriesGrid"></div>
+
+            <div class="all-products">
+                <a href="products.html" class="main-btn">
+                    عرض جميع المنتجات <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <a href="categories.html" class="secondary-btn">
+                    صفحة الأقسام الكاملة
+                </a>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-section container">
+            <div class="section-title">
+                <span></span>
+                <h2>الأكثر طلباً</h2>
+                <span></span>
+            </div>
+
+            <p class="section-description">
+                منتجات مختارة من أجود أنواع البقوليات جاهزة للإضافة إلى سلة المشتريات
+            </p>
+
+            <div class="products-grid-home" id="featuredProductsGrid"></div>
+        </section>
+
+        <!-- Official Posters Showcase (Preserved Company Assets) -->
+        <section class="posters-section container">
+            <div class="section-title">
+                <span></span>
+                <h2>من إصدارات الطباخ إيجيبت</h2>
+                <span></span>
+            </div>
+
+            <p class="section-description">
+                الهوية الرسمية لمنتجات البريمو لفرز وتعبئة المحاصيل الغذائية والبقوليات
+            </p>
+
+            <div class="posters-grid">
+                <figure class="poster-card">
+                    <img src="poster1.jpeg" alt="بوستر الطباخ إيجيبت - البريمو للبقوليات والأرز">
+                    <figcaption>
+                        <span>الطباخ إيجيبت — البريمو الاختيار الصح</span>
+                        <a href="products.html" style="color:var(--red);">تسوق الآن <i class="fa-solid fa-arrow-left"></i></a>
+                    </figcaption>
+                </figure>
+
+                <figure class="poster-card">
+                    <img src="poster3.jpeg" alt="بوستر الطباخ إيجيبت - البريمو">
+                    <figcaption>
+                        <span>Best Healthy Food — من أرض مصر</span>
+                        <a href="about.html" style="color:var(--green);">عن الشركة <i class="fa-solid fa-arrow-left"></i></a>
+                    </figcaption>
+                </figure>
+
+                <!-- لإضافة بوسترات جديدة: ضع الصور باسم poster4.jpeg إلى poster8.jpeg بجانب index.html -->
+                <figure class="poster-card">
+                    <img src="" alt="بوستر البريمو 4" loading="lazy" onerror="this.closest('figure').remove()">
+                    <figcaption><span>الطباخ إيجيبت — البريمو</span><a href="products.html" style="color:var(--red);">تسوق الآن <i class="fa-solid fa-arrow-left"></i></a></figcaption>
+                </figure>
+                <figure class="poster-card">
+                    <img src="poster4.jpeg" alt="بوستر البريمو 5" loading="lazy" onerror="this.closest('figure').remove()">
+                    <figcaption><span>جودة تُرى ... وثقة تدوم</span><a href="about.html" style="color:var(--green);">عن الشركة <i class="fa-solid fa-arrow-left"></i></a></figcaption>
+                </figure>
+                <figure class="poster-card">
+                    <img src="poster2.jpeg" alt="بوستر البريمو 6" loading="lazy" onerror="this.closest('figure').remove()">
+                    <figcaption><span>منتجات البريمو</span><a href="products.html" style="color:var(--red);">تصفح المنتجات <i class="fa-solid fa-arrow-left"></i></a></figcaption>
+                </figure>
+                <figure class="poster-card">
+                    <img src="poster4.jpeg" alt="بوستر البريمو 7" loading="lazy" onerror="this.closest('figure').remove()">
+                    <figcaption><span>الطباخ إيجيبت</span><a href="contact.html" style="color:var(--green);">تواصل معنا <i class="fa-solid fa-arrow-left"></i></a></figcaption>
+                </figure>
+               
+            </div>
+        </section>
+
+        <!-- About Banner -->
+        <section class="about-banner">
+            <div class="container about-content">
+                <div>
+                    <span>الطباخ إيجيبت</span>
+                    <h2>البريمو ... عنوان الجودة والثقة</h2>
+                    <p>
+                        نقدم لكم أجود أنواع الأرز والبقوليات المختارة بعناية فائقة، تجمع بين النقاء والجودة والتعبئة الاحترافية، لنكون اختياركم المفضل للمنزل وتجار الجملة داخل مصر وخارجها.
+                    </p>
+                    <a href="about.html" class="about-btn">
+                        اعرف المزيد عنا <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="about-logo-badge">
+                    <img src="icon.jpeg" alt="شعار الطباخ البريمو EL PRIMO">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-ar">البريمو</span>
+                    <span class="logo-en">EL PRIMO</span>
+                </a>
+                <p>جودة تُرى ... وثقة تدوم. من قلب مصر إلى موائد العالم.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <a href="index.html">الرئيسية</a>
+                <a href="categories.html">الأقسام</a>
+                <a href="products.html">المنتجات</a>
+                <a href="offers.html">العروض</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+                <a href="admin.html">لوحة الإدارة</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>تواصل معنا</h3>
+                <a href="tel:01110600769"><i class="fa-solid fa-phone"></i> 01110600769</a>
+                <a href="tel:01114449092"><i class="fa-solid fa-phone"></i> 01114449092</a>
+                <p><i class="fa-solid fa-location-dot"></i> البحيرة - دمنهور - ك 56 طريق القاهرة الإسكندرية الزراعي - بجوار مجمع الكليات</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>تابعنا</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1CRDea4Yas/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/201110600769" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="contact.html" aria-label="تواصل معنا"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:01110600769" aria-label="اتصال هاتفي"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            جميع الحقوق محفوظة © 2026 البريمو - EL PRIMO | الطباخ إيجيبت
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data-structures.js"></script>
+    <script src="data.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart.js"></script>
+    <script src="ui.js"></script>
+    <script src="hero-posters.js"></script>
+    <script src="home.js"></script>
+</body>
+
+</html>

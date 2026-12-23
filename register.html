@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب | البريمو EL PRIMO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pages.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="container top-content">
+            <div>
+                <span><i class="fa-solid fa-phone"></i> 01110600769</span>
+                <span><i class="fa-solid fa-location-dot"></i> البحيرة - دمنهور</span>
+            </div>
+            <div id="topAuthArea"></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-ar">البريمو</span>
+                <span class="logo-en">EL PRIMO</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                <button id="searchBtn" type="button" aria-label="بحث"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">
+                    <i class="fa-solid fa-cart-shopping"></i> السلة
+                    <span id="cartCount" class="cart-badge">0</span>
+                </a>
+                <a href="login.html" class="account-link" id="headerAccountLink">
+                    <i class="fa-solid fa-user"></i> حسابي
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html"><i class="fa-solid fa-house"></i> الرئيسية</a>
+            <a href="categories.html"><i class="fa-solid fa-border-all"></i> الأقسام</a>
+            <a href="products.html"><i class="fa-solid fa-layer-group"></i> المنتجات</a>
+            <a href="offers.html"><i class="fa-solid fa-tags"></i> العروض</a>
+            <a href="about.html"><i class="fa-solid fa-circle-info"></i> من نحن</a>
+            <a href="contact.html"><i class="fa-solid fa-headset"></i> تواصل معنا</a>
+        </div>
+    </nav>
+
+    <main class="page-section container">
+        <div class="auth-wrapper panel-card">
+            <div class="auth-header">
+                <h1>إنشاء حساب جديد</h1>
+                <p>سجل حسابك الآن لمتابعة طلباتك والاستفادة من عروض البريمو</p>
+            </div>
+
+            <div id="registerAlert" class="alert-box" hidden></div>
+
+            <form id="registerForm" novalidate>
+                <div class="form-group">
+                    <label for="regName">الاسم بالكامل</label>
+                    <input type="text" id="regName" placeholder="مثال: أحمد محمد علي" required autocomplete="name">
+                </div>
+
+                <div class="form-group">
+                    <label for="regEmail">البريد الإلكتروني</label>
+                    <input type="email" id="regEmail" placeholder="example@email.com" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="regPhone">رقم الهاتف</label>
+                    <input type="tel" id="regPhone" placeholder="01XXXXXXXXX" required autocomplete="tel">
+                    <span class="field-hint">رقم هاتف مصري مكون من 11 رقماً يبدأ بـ 010 أو 011 أو 012 أو 015.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="regPassword">كلمة المرور</label>
+                    <div class="password-field">
+                        <input type="password" id="regPassword" placeholder="8 أحرف على الأقل" required autocomplete="new-password">
+                        <button type="button" class="toggle-password" data-target="regPassword" aria-label="إظهار كلمة المرور">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="regConfirmPassword">تأكيد كلمة المرور</label>
+                    <div class="password-field">
+                        <input type="password" id="regConfirmPassword" placeholder="أعد إدخال كلمة المرور" required autocomplete="new-password">
+                        <button type="button" class="toggle-password" data-target="regConfirmPassword" aria-label="إظهار كلمة المرور">
+                            <i class="fa-solid fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <i class="fa-solid fa-user-plus"></i> إنشاء الحساب
+                </button>
+            </form>
+
+            <div class="auth-footer-link">
+                لديك حساب بالفعل؟ <a href="login.html">تسجيل الدخول</a>
+            </div>
+
+            <div class="demo-credentials">
+                <strong>نظام تجريبي مؤقت:</strong> يتم التحقق من عدم تكرار البريد الإلكتروني وتشفير كلمة المرور مؤقتاً عبر Web Crypto (SHA-256 + Salt) داخل الجلسة الحالية فقط. يجب نقل التسجيل إلى Node.js + SQL Server قبل الإطلاق الفعلي.
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-ar">البريمو</span>
+                    <span class="logo-en">EL PRIMO</span>
+                </a>
+                <p>جودة تُرى ... وثقة تدوم.</p>
+            </div>
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <a href="index.html">الرئيسية</a>
+                <a href="products.html">المنتجات</a>
+                <a href="offers.html">العروض</a>
+                <a href="contact.html">تواصل معنا</a>
+            </div>
+            <div class="footer-contact">
+                <h3>تواصل معنا</h3>
+                <a href="tel:01110600769"><i class="fa-solid fa-phone"></i> 01110600769</a>
+                <a href="tel:01114449092"><i class="fa-solid fa-phone"></i> 01114449092</a>
+                <p><i class="fa-solid fa-location-dot"></i> البحيرة - دمنهور - ك 56 طريق القاهرة الإسكندرية الزراعي - بجوار مجمع الكليات</p>
+            </div>
+            <div class="footer-social">
+                <h3>تابعنا</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1CRDea4Yas/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/201110600769" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">جميع الحقوق محفوظة © 2026 البريمو - EL PRIMO</div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data-structures.js"></script>
+    <script src="data.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart.js"></script>
+    <script src="ui.js"></script>
+    <script src="auth-pages.js"></script>
+</body>
+
+</html>

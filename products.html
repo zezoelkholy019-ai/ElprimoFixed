@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجات البريمو | EL PRIMO</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink:wght@400;700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="products.css">
+</head>
+
+<body data-custom-search="true">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-content">
+            <div>
+                <span><i class="fa-solid fa-phone"></i> 01110600769</span>
+                <span><i class="fa-solid fa-location-dot"></i> الطباخ إيجيبت - البريمو</span>
+            </div>
+            <div id="topAuthArea">
+                <a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> تسجيل الدخول</a>
+                <a href="register.html"><i class="fa-solid fa-user-plus"></i> إنشاء حساب</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <span class="logo-ar">البريمو</span>
+                <span class="logo-en">EL PRIMO</span>
+            </a>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن منتج...">
+                <button id="searchBtn" type="button" aria-label="بحث">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">
+                    <i class="fa-solid fa-cart-shopping"></i> السلة
+                    <span id="cartCount" class="cart-badge">0</span>
+                </a>
+                <a href="login.html" class="account-link" id="headerAccountLink">
+                    <i class="fa-solid fa-user"></i> حسابي
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html"><i class="fa-solid fa-house"></i> الرئيسية</a>
+            <a href="categories.html"><i class="fa-solid fa-border-all"></i> الأقسام</a>
+            <a href="products.html" class="active"><i class="fa-solid fa-layer-group"></i> المنتجات</a>
+            <a href="offers.html"><i class="fa-solid fa-tags"></i> العروض</a>
+            <a href="about.html"><i class="fa-solid fa-circle-info"></i> من نحن</a>
+            <a href="contact.html"><i class="fa-solid fa-headset"></i> تواصل معنا</a>
+        </div>
+    </nav>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>منتجات البريمو</h1>
+            <p>اكتشف أجود أنواع البقوليات المختارة بعناية ضمن الأقسام الـ 11 المعتمدة</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container shop-container">
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <i class="fa-solid fa-seedling"></i> أقسام المنتجات
+            </div>
+            <div id="categoryList" class="category-list"></div>
+        </aside>
+
+        <section class="products-section">
+            <div class="products-header">
+                <div>
+                    <h2 id="categoryTitle">جميع المنتجات</h2>
+                    <p id="productsCount">جاري التحميل...</p>
+                </div>
+
+                <div class="products-controls">
+                    <select id="sortProducts" aria-label="ترتيب المنتجات">
+                        <option value="default">الترتيب الافتراضي</option>
+                        <option value="low">السعر من الأقل للأعلى</option>
+                        <option value="high">السعر من الأعلى للأقل</option>
+                        <option value="name">الترتيب حسب الاسم</option>
+                    </select>
+
+                    <button type="button" id="gridView" class="view-btn active" aria-label="عرض شبكي">
+                        <i class="fa-solid fa-grip"></i>
+                    </button>
+
+                    <button type="button" id="listView" class="view-btn" aria-label="عرض قائمة">
+                        <i class="fa-solid fa-list"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="productsGrid" class="products-grid"></div>
+
+            <div id="emptyMessage" class="empty-message" hidden>
+                <i class="fa-solid fa-box-open"></i>
+                <h3>لا توجد منتجات</h3>
+                <p>لم يتم العثور على منتجات مطابقة لبحثك.</p>
+            </div>
+
+            <div class="ds-info-strip">
+                <i class="fa-solid fa-diagram-project"></i>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo footer-logo">
+                    <span class="logo-ar">البريمو</span>
+                    <span class="logo-en">EL PRIMO</span>
+                </a>
+                <p>جودة تُرى ... وثقة تدوم. الطباخ إيجيبت لفرز وتعبئة المحاصيل والبقوليات.</p>
+            </div>
+            <div class="footer-links">
+                <h3>روابط سريعة</h3>
+                <a href="index.html">الرئيسية</a>
+                <a href="categories.html">الأقسام</a>
+                <a href="offers.html">العروض</a>
+                <a href="about.html">من نحن</a>
+                <a href="contact.html">تواصل معنا</a>
+            </div>
+            <div class="footer-contact">
+                <h3>تواصل معنا</h3>
+                <a href="tel:01110600769"><i class="fa-solid fa-phone"></i> 01110600769</a>
+                <a href="tel:01114449092"><i class="fa-solid fa-phone"></i> 01114449092</a>
+                <p><i class="fa-solid fa-location-dot"></i> البحيرة - دمنهور - ك 56 طريق القاهرة الإسكندرية الزراعي - بجوار مجمع الكليات</p>
+            </div>
+            <div class="footer-social">
+                <h3>تابعنا</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1CRDea4Yas/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://wa.me/201110600769" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="contact.html" aria-label="تواصل"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            جميع الحقوق محفوظة © 2026 البريمو - EL PRIMO
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="data-structures.js"></script>
+    <script src="data.js"></script>
+    <script src="auth.js"></script>
+    <script src="cart.js"></script>
+    <script src="ui.js"></script>
+    <script src="products.js"></script>
+</body>
+
+</html>

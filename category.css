@@ -1,0 +1,230 @@
+.category-page {
+    padding: 60px 7%;
+    min-height: 70vh;
+}
+
+.category-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.category-title h1 {
+    color: #176b25;
+    font-size: 35px;
+}
+
+.category-title p {
+    color: #777;
+    margin-top: 10px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-details {
+    padding: 18px;
+}
+
+.product-details h3 {
+    color: #176b25;
+}
+
+.product-details p {
+    color: #777;
+    margin: 12px 0;
+    line-height: 1.8;
+}
+
+.product-price {
+    color: #c9000b;
+    font-weight: bold;
+}
+
+@media(max-width: 700px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 400px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* تحسين صفحة الأقسام وتوافقها مع بقية صفحات الموقع */
+.category-page {
+    width: min(1200px, 92%);
+    margin: 0 auto;
+    padding: 48px 0 70px;
+}
+
+.category-title {
+    position: relative;
+    padding: 28px 20px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #10491c, #176b25);
+    color: #fff;
+    overflow: hidden;
+}
+
+.category-title h1 {
+    color: #fff;
+    font-size: clamp(25px, 4vw, 38px);
+    margin: 0 0 8px;
+}
+
+.category-title p {
+    color: #f0f7ef;
+    margin: 0;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 22px;
+}
+
+.categories-grid .category-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    background: #fff;
+    border: 1px solid #edf0e9;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 7px 24px #173b1710;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.categories-grid .category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 30px #173b1720;
+}
+
+.categories-grid .category-image {
+    height: 175px;
+    background: #f5f7f1;
+}
+
+.categories-grid .category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.categories-grid .category-info {
+    padding: 17px;
+}
+
+.categories-grid .category-info h3 {
+    color: #176b25;
+    margin: 0 0 8px;
+}
+
+.categories-grid .category-info>span {
+    color: #c9000b;
+    font-weight: 800;
+}
+
+@media (max-width: 760px) {
+    .category-page {
+        width: 94%;
+        padding: 28px 0 48px;
+    }
+
+    .category-title {
+        padding: 22px 16px;
+        text-align: center;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .categories-grid .category-image {
+        height: 135px;
+    }
+
+    .categories-grid .category-info {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== إصلاحات تصميم صفحة الأقسام ===== */
+
+/* توسيط الصف الأخير */
+.category-page .categories-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.category-page .category-card {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 calc((100% - 66px) / 4);
+}
+
+/* 4 كروت في الصف */
+.category-page .categories-grid>p {
+    width: 100%;
+    text-align: center;
+}
+
+/* لون نص الزر ومكانه */
+.category-page .category-info>span {
+    color: var(--white);
+    margin-top: auto;
+}
+
+@media (max-width: 1000px) {
+    .category-page .category-card {
+        flex-basis: calc((100% - 44px) / 3);
+    }
+
+    /* 3 كروت */
+}
+
+@media (max-width: 760px) {
+    .category-page .category-card {
+        flex-basis: calc((100% - 12px) / 2);
+    }
+
+    /* كارتين */
+    .category-page .category-info>span {
+        padding: 7px 10px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 320px) {
+    .category-page .category-card {
+        flex-basis: 100%;
+    }
+}

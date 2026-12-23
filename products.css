@@ -1,0 +1,299 @@
+/* ============================================================================
+   EL PRIMO (البريمو) - تنسيقات صفحة المنتجات (تُحمّل مع style.css)
+   ============================================================================ */
+
+.page-banner {
+    background: linear-gradient(105deg, rgba(16, 73, 28, 0.9), rgba(23, 107, 37, 0.84)), url("poster1.jpeg") center/cover;
+    padding: 48px 0;
+    color: var(--white);
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-family: "Aref Ruqaa Ink", serif;
+    font-size: clamp(38px, 5vw, 52px);
+    margin-bottom: 6px;
+}
+
+.page-banner p {
+    font-size: 16px;
+    color: #f4eedf;
+}
+
+.shop-container {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 24px;
+    padding-top: 32px;
+    padding-bottom: 60px;
+    align-items: start;
+}
+
+/* Sidebar */
+.sidebar {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    position: sticky;
+    top: 68px;
+    box-shadow: var(--shadow-sm);
+}
+
+.sidebar-title {
+    background: var(--green);
+    color: var(--white);
+    padding: 15px 18px;
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.category-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.category-item {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #f0e8db;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 14px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;
+    color: var(--text);
+    text-align: right;
+}
+
+.category-item:last-child {
+    border-bottom: none;
+}
+
+.category-item-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.category-thumb {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+}
+
+.category-thumb-icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #edf7ee;
+    color: var(--green);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.category-item:hover {
+    background: #f2f8f3;
+    color: var(--green);
+}
+
+.category-item.active {
+    background: #e5f4e6;
+    color: var(--dark-green);
+    border-right: 5px solid var(--green);
+}
+
+/* Products Header */
+.products-section {
+    min-width: 0;
+}
+
+.products-header {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    box-shadow: var(--shadow-sm);
+}
+
+.products-header h2 {
+    font-size: 22px;
+    color: var(--dark-green);
+}
+
+.products-header p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.products-controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.products-controls select {
+    padding: 9px 12px;
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: #fcfaf6;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-btn {
+    border: 1px solid var(--border);
+    background: #f7f3ec;
+    color: #555;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.view-btn.active {
+    background: var(--red);
+    border-color: var(--red);
+    color: var(--white);
+}
+
+/* Grid & List Views */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.products-grid.list-view {
+    grid-template-columns: 1fr;
+}
+
+.list-view .product-card {
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.list-view .product-image {
+    width: 210px;
+    min-width: 210px;
+    height: auto;
+    min-height: 155px;
+}
+
+.list-view .product-info {
+    justify-content: center;
+    gap: 6px;
+}
+
+.list-view .product-actions-row {
+    max-width: 280px;
+}
+
+/* Empty Message */
+.empty-message {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 50px 18px;
+    border-radius: var(--radius-md);
+    text-align: center;
+    color: var(--muted);
+}
+
+.empty-message[hidden] {
+    display: none;
+}
+
+.empty-message i {
+    font-size: 52px;
+    color: var(--green);
+    margin-bottom: 14px;
+}
+
+.ds-info-strip {
+    margin-top: 16px;
+    background: #edf7ee;
+    border: 1px solid #cce6cf;
+    color: var(--dark-green);
+    border-radius: var(--radius-sm);
+    padding: 10px 14px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Responsive */
+@media (max-width: 1050px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .shop-container {
+        grid-template-columns: 230px 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .shop-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .category-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-item {
+        font-size: 12px;
+        padding: 9px 10px;
+    }
+
+    .products-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .products-controls select {
+        flex: 1;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .list-view .product-image {
+        width: 115px;
+        min-width: 115px;
+    }
+}
+
+@media (max-width: 400px) {
+    .products-grid,
+    .category-list {
+        grid-template-columns: 1fr;
+    }
+}
